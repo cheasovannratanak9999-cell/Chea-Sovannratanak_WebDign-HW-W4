@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      body {
+        margin: 0;
+        padding: 1em;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+        background: #f0f0f0;
+      }
+
+      header,
+      footer {
+        background: #1e90ff;
+        border-radius: 0.5rem;
+        color: white;
+        text-align: center;
+        padding: 1em;
+      }
+
+      footer {
+        background: #4169e1;
+      }
+
+
+      .content {
+        display: flex;
+        flex-direction: row;
+        gap: 1em;
+        flex-grow: 1;
+      }
+
+      .main {
+        background: #3cb371;
+        border-radius: 0.5rem;
+        flex-grow: 3;
+        padding: 1em;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1em;
+        justify-content: center;
+        align-content: flex-start;
+      }
+
+      .item {
+        background: #2f8d59;
+        border-radius: 0.5rem;
+        width: 100px;
+        height: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-weight: bold;
+      }
+
+      .sidebar {
+        background: #f64347;
+        border-radius: 0.5rem;
+        flex-grow: 1;
+        padding: 1em;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <header>header</header>
+
+    <div class="content">
+      <section class="main">
+        <div class="item">Item</div>
+        <div class="item">Item</div>
+        <div class="item">Item</div>
+        <div class="item">Item</div>
+        <div class="item">Item</div>
+        <div class="item">Item</div>
+        <div class="item">Item</div>
+        <div class="item">Item</div>
+      </section>
+
+      <aside class="sidebar">sidebar</aside>
+    </div>
+
+    <footer>footer</footer>
+  </body>
+</html>
